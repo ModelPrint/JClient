@@ -1,0 +1,19 @@
+[Unit]
+Description=JClient Backend Service
+Documentation=https://github.com/JClient
+After=network.target
+
+[Service]
+Type=simple
+User=jclient
+WorkingDirectory=/opt/jclient/backend
+ExecStart=/usr/bin/node /opt/jclient/backend/server.js
+Restart=on-failure
+RestartSec=5
+EnvironmentFile=/etc/jclient/backend.env
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=jclient-backend
+
+[Install]
+WantedBy=multi-user.target
