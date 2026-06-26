@@ -28,7 +28,7 @@
   "bundle": {
     "active": true,
     "targets": "nsis",
-    "icon": [],
+    "icon": ["../../launcher/public/icon.svg"],
     "windows": {
       "wix": null,
       "nsis": {}
